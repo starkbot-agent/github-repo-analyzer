@@ -1,0 +1,15 @@
+# Core dependencies
+requests>=2.25.0
+click>=7.0
+flask>=1.1.0
+radon>=4.0.0
+bandit>=1.7.0
+tabulate>=0.8.0
+urllib3>=1.26.0
+
+# Optional development dependencies (uncomment if needed)
+# pytest>=6.0.0
+# pytest-cov>=2.10.0
+# black>=21.0.0
+# flake8>=3.8.0
+# mypy>=0.800

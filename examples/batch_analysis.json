@@ -1,0 +1,15 @@
+{
+  "repositories": [
+    "https://github.com/microsoft/vscode",
+    "https://github.com/facebook/react",
+    "https://github.com/python/cpython",
+    "https://github.com/nodejs/node",
+    "https://github.com/golang/go"
+  ],
+  "analysis_config": {
+    "include_security": true,
+    "include_complexity": true,
+    "depth": 3,
+    "format": "json"
+  }
+}
